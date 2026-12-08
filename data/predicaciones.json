@@ -2,6 +2,30 @@
   "status": "ok",
   "items": [
     {
+      "title": "Listo para las oportunidades.",
+      "pubDate": "2026-12-07 16:54:36",
+      "link": "https://www.ivoox.com/listo-para-oportunidades-audios-mp3_rf_184965023_1.html",
+      "enclosure": {
+        "link": "https://www.ivoox.com/listo-para-oportunidades_mf_184965023_feed_1.mp3"
+      }
+    },
+    {
+      "title": "Tema: A Dios no se le olvida nada",
+      "pubDate": "2026-12-07 16:43:08",
+      "link": "https://www.ivoox.com/tema-a-dios-no-se-le-olvida-nada-audios-mp3_rf_184964662_1.html",
+      "enclosure": {
+        "link": "https://www.ivoox.com/tema-a-dios-no-se-le-olvida-nada_mf_184964662_feed_1.mp3"
+      }
+    },
+    {
+      "title": "Tema: No digas que si",
+      "pubDate": "2026-12-07 16:41:14",
+      "link": "https://www.ivoox.com/tema-no-digas-si-audios-mp3_rf_184964579_1.html",
+      "enclosure": {
+        "link": "https://www.ivoox.com/tema-no-digas-si_mf_184964579_feed_1.mp3"
+      }
+    },
+    {
       "title": "Tema: No se rinda",
       "pubDate": "2026-11-30 16:02:07",
       "link": "https://www.ivoox.com/tema-no-se-rinda-audios-mp3_rf_184592380_1.html",
@@ -215,30 +239,6 @@
       "link": "https://www.ivoox.com/tema-como-funciona-iglesia-ll-audios-mp3_rf_180907480_1.html",
       "enclosure": {
         "link": "https://www.ivoox.com/tema-como-funciona-iglesia-ll_mf_180907480_feed_1.mp3"
-      }
-    },
-    {
-      "title": "Como funciona la Iglesia .",
-      "pubDate": "2026-09-21 04:41:05",
-      "link": "https://www.ivoox.com/como-funciona-iglesia-audios-mp3_rf_180904897_1.html",
-      "enclosure": {
-        "link": "https://www.ivoox.com/como-funciona-iglesia_mf_180904897_feed_1.mp3"
-      }
-    },
-    {
-      "title": "Tema: Porque no estoy dando fruto",
-      "pubDate": "2026-09-20 00:05:30",
-      "link": "https://www.ivoox.com/tema-porque-no-estoy-dando-fruto-audios-mp3_rf_180866731_1.html",
-      "enclosure": {
-        "link": "https://www.ivoox.com/tema-porque-no-estoy-dando-fruto_mf_180866731_feed_1.mp3"
-      }
-    },
-    {
-      "title": "Titulo :Perseverancia en el Señor.",
-      "pubDate": "2026-09-18 14:05:21",
-      "link": "https://www.ivoox.com/titulo-perseverancia-senor-audios-mp3_rf_180817981_1.html",
-      "enclosure": {
-        "link": "https://www.ivoox.com/titulo-perseverancia-senor_mf_180817981_feed_1.mp3"
       }
     }
   ]
