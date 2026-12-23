@@ -2,6 +2,14 @@
   "status": "ok",
   "items": [
     {
+      "title": "Título: No pierdas la visión",
+      "pubDate": "2026-12-23 17:52:09",
+      "link": "https://www.ivoox.com/titulo-no-pierdas-vision-audios-mp3_rf_185823436_1.html",
+      "enclosure": {
+        "link": "https://www.ivoox.com/titulo-no-pierdas-vision_mf_185823436_feed_1.mp3"
+      }
+    },
+    {
       "title": "Tema: La Bendicion de la palabra de Dios",
       "pubDate": "2026-12-14 16:54:42",
       "link": "https://www.ivoox.com/tema-la-bendicion-palabra-dios-audios-mp3_rf_185329492_1.html",
@@ -231,14 +239,6 @@
       "link": "https://www.ivoox.com/vida-o-muerte-audios-mp3_rf_182022882_1.html",
       "enclosure": {
         "link": "https://www.ivoox.com/vida-o-muerte_mf_182022882_feed_1.mp3"
-      }
-    },
-    {
-      "title": "Sin santidad nadie verá al señor",
-      "pubDate": "2026-10-11 04:25:55",
-      "link": "https://www.ivoox.com/sin-santidad-nadie-vera-al-senor-audios-mp3_rf_181988612_1.html",
-      "enclosure": {
-        "link": "https://www.ivoox.com/sin-santidad-nadie-vera-al-senor_mf_181988612_feed_1.mp3"
       }
     }
   ]
